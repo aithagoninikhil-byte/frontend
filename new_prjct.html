@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management Portal</title>
+
+    <style>
+        /* =========================
+           Universal Selector
+        ========================= */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* =========================
+           Body
+        ========================= */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+        }
+
+        /* =========================
+           Header
+        ========================= */
+        header {
+            background-color: #0066cc;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        header h1 {
+            margin-bottom: 10px;
+        }
+
+        /* =========================
+           Navigation
+        ========================= */
+        nav {
+            background-color: #333;
+            display: flex;
+            justify-content: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 15px 25px;
+        }
+
+        nav a:hover {
+            background-color: orange;
+        }
+
+        /* =========================
+           Hero Section
+        ========================= */
+        .hero {
+            background: linear-gradient(to right, #2193b0, #6dd5ed);
+            color: white;
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        .hero h2 {
+            font-size: 40px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 20px;
+            margin-bottom: 20px;
+        }
+
+        button {
+            background-color: #0066cc;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: green;
+        }
+
+        /* =========================
+           Section Heading
+        ========================= */
+        .heading {
+            text-align: center;
+            margin: 40px 0 20px;
+            color: #333;
+        }
+
+        /* =========================
+           Student Cards (Flexbox)
+        ========================= */
+        .students {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+            padding: 20px;
+        }
+
+        .card {
+            width: 260px;
+            background: white;
+            border-radius: 10px;
+            text-align: center;
+            padding: 20px;
+            box-shadow: 0 0 10px gray;
+            transition: 0.4s;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+        }
+
+        .card img {
+            width: 120px;
+            border-radius: 50%;
+            margin-bottom: 15px;
+        }
+
+        .card h3 {
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            margin-bottom: 15px;
+        }
+
+        /* =========================
+           CSS Grid
+        ========================= */
+        .courses {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            padding: 30px;
+        }
+
+        .course {
+            background: white;
+            padding: 30px;
+            text-align: center;
+            border-radius: 10px;
+            box-shadow: 0 0 10px gray;
+            font-size: 22px;
+        }
+
+        /* =========================
+           Registration Form
+        ========================= */
+        form {
+            width: 400px;
+            margin: 40px auto;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px gray;
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        input,
+        select,
+        textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            margin-bottom: 15px;
+        }
+
+        textarea {
+            resize: none;
+        }
+
+        /* =========================
+           Footer
+        ========================= */
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        /* =========================
+           Responsive Design
+        ========================= */
+        @media (max-width:768px) {
+
+            nav {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .students {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .courses {
+                grid-template-columns: 1fr;
+            }
+
+            form {
+                width: 90%;
+            }
+
+            .hero h2 {
+                font-size: 28px;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Header -->
+
+    <header>
+
+        <h1>Student Management Portal</h1>
+
+        <p>Learn • Practice • Grow</p>
+
+    </header>
+
+    <!-- Navigation -->
+
+    <nav>
+
+        <a href="#">Home</a>
+
+        <a href="#">Students</a>
+
+        <a href="#">Courses</a>
+
+        <a href="#">Contact</a>
+
+    </nav>
+
+    <!-- Hero Section -->
+
+    <section class="hero">
+
+        <h2>Welcome to Student Management Portal</h2>
+
+        <p>Learn HTML and CSS by building beautiful web pages.</p>
+
+        <button>Explore Courses</button>
+
+    </section>
+
+    <!-- Student Cards -->
+
+    <h2 class="heading">Top Students</h2>
+
+    <section class="students">
+
+        <div class="card">
+
+
+            <img src="C:\Users\aitha\OneDrive\Pictures\WhatsApp Image 2026-07-04 at 10.50.20 AM.jpeg" alt="Student">
+
+            <h3>Shivamani</h3>
+
+            <p>Web Development</p>
+
+            <button>View Profile</button>
+
+        </div>
+
+        <div class="card">
+
+            <img src="C:\Users\aitha\OneDrive\Pictures\WhatsApp Image 2026-07-04 at 10.56.19 AM.jpeg" alt="Student">
+
+            <h3>Alex Bamardhi+</h3>
+
+            <p>Java Full Stack</p>
+
+            <button>View Profile</button>
+
+        </div>
+
+        <div class="card">
+
+            <img src="C:\Users\aitha\OneDrive\Pictures\IMAGES\img_bw.JPG" alt="Student">
+
+            <h3>Nikhil</h3>
+
+            <p>Python Programming</p>
+
+            <button>View Profile</button>
+
+        </div>
+
+    </section>
+
+    <!-- Courses -->
+
+    <h2 class="heading">Available Courses</h2>
+
+    <section class="courses">
+
+        <div class="course">HTML</div>
+
+        <div class="course">CSS</div>
+
+        <div class="course">JavaScript</div>
+
+        <div class="course">React</div>
+
+        <div class="course">Java</div>
+
+        <div class="course">Python</div>
+
+    </section>
+
+    <!-- Registration Form -->
+
+    <h2 class="heading">Student Registration Form</h2>
+
+    <form>
+
+        <label>Student Name</label>
+
+        <input type="text" placeholder="Enter Name">
+
+        <label>Email</label>
+
+        <input type="email" placeholder="Enter Email">
+
+        <label>Age</label>
+
+        <input type="number" placeholder="Enter Age">
+
+        <label>Select Course</label>
+
+        <select>
+
+            <option>HTML</option>
+
+            <option>CSS</option>
+
+            <option>JavaScript</option>
+
+            <option>Java</option>
+
+            <option>Python</option>
+
+        </select>
+
+        <label>Address</label>
+
+        <textarea rows="4" placeholder="Enter Address"></textarea>
+
+        <button type="submit">Register</button>
+
+    </form>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>© 2026 Student Management Portal | Designed using HTML & CSS</p>
+
+    </footer>
+
+</body>
+
+</html>

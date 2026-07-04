@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>    
+    <style>
+        table {
+            border: 2px solid black;
+            border-collapse: collapse;
+        }
+        td {
+            border: 1px solid black;
+            width: 60px;
+            height: 60px;
+            text-align: center;
+            font-size: 20px;
+        }
+        #display {
+            width: 240px;
+            height: 40px;
+            text-align: right;
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+    <center>
+        <h1>Calculator Layout</h1>
+        <table>
+            <tr>
+                <td colspan="4">
+                    <input type="text" id="display" disabled>
+                </td>
+            </tr>
+            <tr>
+                <td>7</td>
+                <td>8</td>
+                <td>9</td>
+                <td>/</td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td>5</td>
+                <td>6</td>
+                <td>*</td>
+            </tr>
+            <tr>
+                <td>1</td>
+                <td>2</td>
+                <td>3</td>
+                <td>-</td>
+            </tr>
+            <tr>
+                <td>0</td>
+                <td>.</td>
+                <td>=</td>
+                <td>+</td>
+            </tr>
+            <tr>
+                <td colspan="4">C</td>
+            </tr>
+        </table>
+    </center>
+</body>
+</html>
