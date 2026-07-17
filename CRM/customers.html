@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Customer Management | CRM</title>
+
+    <link rel="stylesheet" href="css.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<nav class="navbar">
+
+    <div class="logo">
+
+        <h2>
+
+            <i class="fa-solid fa-users"></i>
+
+            CRM System
+
+        </h2>
+
+    </div>
+
+    <div>
+
+        <button class="btn search-btn"
+        onclick="window.location.href='dashboard.html'">
+
+            <i class="fa-solid fa-house"></i>
+
+            Dashboard
+
+        </button>
+
+        <button class="btn add-btn"
+        onclick="window.location.href='reports.html'">
+
+            <i class="fa-solid fa-chart-line"></i>
+
+            Reports
+
+        </button>
+
+        <button class="logout-btn"
+        onclick="logout()">
+
+            <i class="fa-solid fa-right-from-bracket"></i>
+
+            Logout
+
+        </button>
+
+    </div>
+
+</nav>
+
+<!-- ================= CONTAINER ================= -->
+
+<div class="container">
+
+<h1 id="greeting">
+
+    👥 Customer Management
+
+</h1>
+
+<p>
+
+Manage all customer records from one place.
+
+</p>
+
+<br>
+
+<!-- ================= SUMMARY CARDS ================= -->
+
+<div class="cards">
+
+<div class="card">
+
+<i class="fa-solid fa-users"></i>
+
+<h3>Total Customers</h3>
+
+<p id="totalCustomerCount">0</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-user-plus"></i>
+
+<h3>New Customers</h3>
+
+<p id="newCustomerCount">0</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-address-book"></i>
+
+<h3>Customer Records</h3>
+
+<p>Available</p>
+
+</div>
+
+</div>
+
+<br><br>
+
+<!-- ================= ADD CUSTOMER ================= -->
+
+<form id="customerForm">
+
+<h2>
+
+<i class="fa-solid fa-user-plus"></i>
+
+Add / Update Customer
+
+</h2>
+
+<input
+type="hidden"
+id="customerId">
+
+<label>
+
+<i class="fa-solid fa-user"></i>
+
+Customer Name
+
+</label>
+
+<input
+type="text"
+id="name"
+placeholder="Enter Customer Name"
+required>
+
+<label>
+
+<i class="fa-solid fa-envelope"></i>
+
+Email
+
+</label>
+
+<input
+type="email"
+id="email"
+placeholder="Enter Email Address"
+required>
+
+<label>
+
+<i class="fa-solid fa-phone"></i>
+
+Phone Number
+
+</label>
+
+<input
+type="text"
+id="phone"
+placeholder="Enter Phone Number"
+required>
+
+<button
+type="submit"
+class="btn add-btn">
+
+<i class="fa-solid fa-floppy-disk"></i>
+
+Save Customer
+
+</button>
+
+</form>
+
+<!-- ================= SEARCH ================= -->
+
+<div class="search-box">
+
+<input
+type="text"
+id="search"
+placeholder="🔍 Search by Name, Email or Phone">
+
+<button
+class="btn search-btn"
+onclick="searchCustomer()">
+
+<i class="fa-solid fa-magnifying-glass"></i>
+
+Search
+
+</button>
+
+</div>
+
+<!-- ================= CUSTOMER TABLE ================= -->
+
+<h2>
+
+<i class="fa-solid fa-table"></i>
+
+Customer List
+
+</h2>
+
+<br>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>ID</th>
+
+<th>Name</th>
+
+<th>Email</th>
+
+<th>Phone</th>
+
+<th>Actions</th>
+
+</tr>
+
+</thead>
+
+<tbody id="customerTable">
+
+<!-- Loaded by customer.js -->
+
+</tbody>
+
+</table>
+
+</div>
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+<p>
+
+© 2026 CRM System | Developed by Raj
+
+</p>
+
+</footer>
+
+<script src="customer.js"></script>
+
+<script>
+
+// Dashboard Cards
+
+let customers = JSON.parse(localStorage.getItem("customers")) || [];
+
+document.getElementById("totalCustomerCount").innerHTML = customers.length;
+
+document.getElementById("newCustomerCount").innerHTML =
+Math.min(customers.length,5);
+
+</script>
+
+</body>
+
+</html>

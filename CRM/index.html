@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRM System - Login</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="login-container">
+
+        <div class="login-box">
+
+            <h1>CRM System</h1>
+
+            <p>Customer Relationship Management</p>
+
+            <form id="loginForm">
+
+                <div class="input-group">
+
+                    <label>
+                        <i class="fa fa-user"></i>
+                        Username
+                    </label>
+
+                    <input
+                        type="text"
+                        id="username"
+                        placeholder="Enter Username"
+                        required>
+
+                </div>
+
+                <div class="input-group">
+
+                    <label>
+                        <i class="fa fa-lock"></i>
+                        Password
+                    </label>
+
+                    <input
+                        type="password"
+                        id="password"
+                        placeholder="Enter Password"
+                        required>
+
+                </div>
+
+                <button type="submit" class="login-btn">
+                    Login
+                </button>
+
+                <p id="message"></p>
+
+            </form>
+
+            <div class="login-info">
+                <h3>Demo Login</h3>
+
+                <p><strong>Username:</strong> admin</p>
+
+                <p><strong>Password:</strong> admin123</p>
+            </div>
+
+        </div>
+
+    </div>
+
+   <script src="jslogin.js"></script>
+</body>
+</html>

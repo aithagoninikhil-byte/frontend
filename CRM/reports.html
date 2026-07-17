@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CRM Reports</title>
+
+    <link rel="stylesheet" href="css.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<nav class="navbar">
+
+    <div class="logo">
+
+        <h2>
+            <i class="fa-solid fa-chart-line"></i>
+            CRM Reports
+        </h2>
+
+    </div>
+
+    <div>
+
+        <button class="btn search-btn"
+        onclick="window.location.href='dashboard.html'">
+
+            <i class="fa-solid fa-house"></i>
+            Dashboard
+
+        </button>
+
+        <button class="btn add-btn"
+        onclick="window.location.href='customers.html'">
+
+            <i class="fa-solid fa-users"></i>
+            Customers
+
+        </button>
+
+        <button class="logout-btn"
+        onclick="logout()">
+
+            <i class="fa-solid fa-right-from-bracket"></i>
+            Logout
+
+        </button>
+
+    </div>
+
+</nav>
+
+<!-- ================= MAIN CONTAINER ================= -->
+
+<div class="container">
+
+<h1 id="greeting">
+
+    📊 Customer Reports
+
+</h1>
+
+<p>
+
+Monitor customer statistics and business reports.
+
+</p>
+
+<br>
+
+<!-- ================= REPORT CARDS ================= -->
+
+<div class="cards">
+
+    <div class="card">
+
+        <i class="fa-solid fa-users"></i>
+
+        <h3>Total Customers</h3>
+
+        <p id="totalCustomers">0</p>
+
+    </div>
+
+    <div class="card">
+
+        <i class="fa-solid fa-user-check"></i>
+
+        <h3>Active Customers</h3>
+
+        <p id="activeCustomers">0</p>
+
+    </div>
+
+    <div class="card">
+
+        <i class="fa-solid fa-user-xmark"></i>
+
+        <h3>Inactive Customers</h3>
+
+        <p id="inactiveCustomers">0</p>
+
+    </div>
+
+    <div class="card">
+
+        <i class="fa-solid fa-user-plus"></i>
+
+        <h3>Recently Added</h3>
+
+        <p id="recentCustomersCount">0</p>
+
+    </div>
+
+</div>
+
+<br><br>
+
+<!-- ================= QUICK SUMMARY ================= -->
+
+<div class="cards">
+
+    <div class="card">
+
+        <i class="fa-solid fa-chart-column"></i>
+
+        <h3>Business Growth</h3>
+
+        <p>Excellent</p>
+
+    </div>
+
+    <div class="card">
+
+        <i class="fa-solid fa-award"></i>
+
+        <h3>Customer Satisfaction</h3>
+
+        <p>95%</p>
+
+    </div>
+
+</div>
+
+<br><br>
+
+<!-- ================= REPORT TABLE ================= -->
+
+<h2>
+
+<i class="fa-solid fa-table"></i>
+
+Customer Report
+
+</h2>
+
+<br>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>ID</th>
+
+<th>Name</th>
+
+<th>Email</th>
+
+<th>Phone</th>
+
+</tr>
+
+</thead>
+
+<tbody id="reportTable">
+
+</tbody>
+
+</table>
+
+</div>
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+<p>
+
+© 2026 CRM System | Developed by Raj
+
+</p>
+
+</footer>
+
+<script src="jsreports.js"></script>
+
+<script>
+
+// Greeting Message
+
+const hour = new Date().getHours();
+
+let greeting = "";
+
+if(hour < 12){
+
+greeting = "☀️ Good Morning";
+
+}
+else if(hour < 18){
+
+greeting = "🌤 Good Afternoon";
+
+}
+else{
+
+greeting = "🌙 Good Evening";
+
+}
+
+document.getElementById("greeting").innerHTML =
+greeting + " - Customer Reports";
+
+</script>
+
+</body>
+
+</html>
